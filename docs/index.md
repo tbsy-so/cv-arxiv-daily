@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.07
+## Updated on 2026.12.11
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## SLAM
@@ -9154,6 +9154,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**A Variational Approach to Elastic Curve Optimization on Deforming Surfaces**|Tom Franke et.al.|[2612.17216](http://arxiv.org/abs/2612.17216)|null|
+|**2026-12-10**|**IsoCal-TTA: Label-Free Online Calibration for Test-Time Adaptation (Student Abstract)**|Vineet Yadav et.al.|[2612.17154](http://arxiv.org/abs/2612.17154)|null|
+|**2026-12-10**|**SAR-2DGS: Resolution-Decoupled 2D Gaussian Surfel Splatting for Explicit 3D Surface Reconstruction from Multi-View SAR Images**|Hanhong Xu et.al.|[2612.16324](http://arxiv.org/abs/2612.16324)|null|
+|**2026-12-08**|**Conditional Walk-Jump Sampling: Predictor-Free Guidance for Antibody Design**|Taylor Joren et.al.|[2612.14017](http://arxiv.org/abs/2612.14017)|null|
+|**2026-12-08**|**A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation**|Anik Ekka et.al.|[2612.13797](http://arxiv.org/abs/2612.13797)|null|
+|**2026-12-08**|**Learning Heterogeneous Spatial Frequency Mappings for SAR-to-Optical Image Translation via Mixture-of-Experts Routing**|He Gao et.al.|[2612.12350](http://arxiv.org/abs/2612.12350)|null|
+|**2026-12-08**|**GloSAR-CDC: A Global-Scale Benchmark for Bi-Temporal SAR Change Detection and Change Captioning**|Jinqi Zhang et.al.|[2612.11056](http://arxiv.org/abs/2612.11056)|null|
+|**2026-12-07**|**Ground3: Large Multimodal Model for Grounded Detection across Optical, SAR, and Text Modalities**|Ruiqing Yu et.al.|[2612.11050](http://arxiv.org/abs/2612.11050)|null|
+|**2026-12-06**|**Dark Matter estimation as simple as possible**|Eleonora Panini et.al.|[2612.10025](http://arxiv.org/abs/2612.10025)|null|
+|**2026-12-06**|**FAIR-SAR-2M: A Measured-Generated Full-Aspect SAR Dataset for Automatic Target Recognition**|Yingyan Hou et.al.|[2612.09873](http://arxiv.org/abs/2612.09873)|null|
 |**2026-12-03**|**StableVG: Maintaining Language-Target Correspondence for Robust Remote Sensing Visual Grounding**|Yu Wan et.al.|[2612.05066](http://arxiv.org/abs/2612.05066)|null|
 |**2026-12-02**|**Permuted Evolutionary Tuning Improves Protein Language Modeling for Variant Effect Prediction**|Saar Shoer et.al.|[2612.04304](http://arxiv.org/abs/2612.04304)|null|
 |**2026-12-02**|**De-Bypassing Inverse Dynamics for Transfemoral Amputee Gait Prediction: A Pilot Study**|Saar Nitecki et.al.|[2612.03997](http://arxiv.org/abs/2612.03997)|null|
@@ -9542,6 +9552,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**Boosting Driving World Models with LiDAR Supervision**|Stéphane Eilles-Chan Way et.al.|[2612.17126](http://arxiv.org/abs/2612.17126)|null|
+|**2026-12-10**|**INSIGHTS: a High-Density, Multi-Metropolitan-Scale Aerial LiDAR Dataset for Transportation Digital Twins**|Jeffrey Liu et.al.|[2612.17098](http://arxiv.org/abs/2612.17098)|null|
+|**2026-12-10**|**BriLL: Bridging the Perception Gap in LiDAR Height Maps for Humanoid Locomotion**|Yiwen Wang et.al.|[2612.16671](http://arxiv.org/abs/2612.16671)|null|
+|**2026-12-09**|**Aion: Unified 4D Reconstruction, Tracking, and Forecasting in Continuous Time**|Samuel Li et.al.|[2612.15409](http://arxiv.org/abs/2612.15409)|null|
+|**2026-12-09**|**GeoAuto: Output-Level Geometry Supervision for Driving VLAs**|Feng Qiao et.al.|[2612.15210](http://arxiv.org/abs/2612.15210)|null|
+|**2026-12-10**|**Scorer-Constrained Residual Feature Adaptation for LiDAR Out-of-Distribution Detection**|Yuxing Liu et.al.|[2612.15134](http://arxiv.org/abs/2612.15134)|null|
+|**2026-12-09**|**RectifiedSF: Mamba-Fused Rectified Flow for Point Cloud Scene Flow Estimation**|Yiming Chen et.al.|[2612.14907](http://arxiv.org/abs/2612.14907)|null|
+|**2026-12-09**|**$π^2$ : A Simple Framework for 2D-to-3D Registration**|Hao Deng et.al.|[2612.14862](http://arxiv.org/abs/2612.14862)|null|
+|**2026-12-09**|**SRCE: Sensor-Relative Context Encoding for Ultra-Sparse LiDAR Object Detection**|Xin Zhao et.al.|[2612.14576](http://arxiv.org/abs/2612.14576)|null|
+|**2026-12-09**|**GeoSurprise: Geometry-Aware Spatial Surprise Diffusion for Low-Altitude Remote Sensing Shadow Removal**|Yuqian Meng et.al.|[2612.14367](http://arxiv.org/abs/2612.14367)|null|
 |**2026-12-03**|**Pegasus: Probabilistic Performance Guarantees for On-Demand Provisioning of Service Compositions**|Boris Sedlak et.al.|[2612.06197](http://arxiv.org/abs/2612.06197)|null|
 |**2026-12-03**|**Diagnosing Classification Uncertainty of Hyperspectral Land-Cover Maps with Conformal Prediction and Spectral Unmixing**|Lina Jarboui et.al.|[2612.06068](http://arxiv.org/abs/2612.06068)|null|
 |**2026-12-03**|**Point Clustering Encoders**|Evangelos Chatzipantazis et.al.|[2612.06017](http://arxiv.org/abs/2612.06017)|null|
@@ -9937,6 +9957,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**Non-unique interpretations of turbulence measurements using dynamics-guided diffusion**|Andrew Cleary et.al.|[2612.17101](http://arxiv.org/abs/2612.17101)|null|
+|**2026-12-09**|**HealDA v2: Scaling AI data assimilation until it outperforms its own training target**|Aayush Gupta et.al.|[2612.15734](http://arxiv.org/abs/2612.15734)|null|
+|**2026-12-09**|**Towards Global 1km, 1hr Precipitation Data with Diffusion-Based Data**|Shivanshi Singh et.al.|[2612.14729](http://arxiv.org/abs/2612.14729)|null|
+|**2026-12-08**|**Continuous data assimilation for the compressible Navier-Stokes equations**|Megala Anandan et.al.|[2612.14037](http://arxiv.org/abs/2612.14037)|null|
+|**2026-12-07**|**Interpretable Multimodal Data Fusion via Optimal Transport Alignment and Feature Graph Embedding**|Tiantian Yang et.al.|[2612.11624](http://arxiv.org/abs/2612.11624)|null|
+|**2026-12-07**|**Proving Nonidentifiability in Causal Inference and Missing Data Problems by Extending Elementary Constructions**|Juha Karvanen et.al.|[2612.11242](http://arxiv.org/abs/2612.11242)|null|
+|**2026-12-07**|**FusedSpaceFed: Enhanced Federated Learning Through Dual-Space Data Fusion**|Antonio Di Cecco et.al.|[2612.10635](http://arxiv.org/abs/2612.10635)|null|
+|**2026-12-04**|**Chromatic Gibbs Sampling for Long-Range Data Assimilation**|Fanny Bodart et.al.|[2612.07667](http://arxiv.org/abs/2612.07667)|null|
+|**2026-12-04**|**Statistical data fusion of crowdsourced and seismological data for enhanced ground motion fields and ShakeMaps in Campi Flegrei**|Lorenzo Tedesco et.al.|[2612.07121](http://arxiv.org/abs/2612.07121)|null|
+|**2026-12-03**|**CRPS-Var: Variational data assimilation of noisy and extremely sparse observations**|Anastasia Georgiou et.al.|[2612.06593](http://arxiv.org/abs/2612.06593)|null|
 |**2026-12-03**|**IRRADIA: an Attention-based Neural emulation of Infrared Radiative Transfer Model for hyperspectral sensors**|Simone Raciti et.al.|[2612.05495](http://arxiv.org/abs/2612.05495)|null|
 |**2026-12-03**|**First Operational Verification of a Kilometre-Scale Regional Forecasting System for India: The WeatherEx Forecasting System (WFS), 2018-2026**|Akshay Sunil et.al.|[2612.05112](http://arxiv.org/abs/2612.05112)|null|
 |**2026-12-02**|**Machine Learning-Based Prediction of MaaS Availabilities for Sustainable, Intermodal Mobility**|Uwe Zeltmann et.al.|[2612.04245](http://arxiv.org/abs/2612.04245)|null|
@@ -10272,6 +10302,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**Cauchy-Riemann Regularization for Extrapolation and Structured Representations**|Marina Barannikov et.al.|[2612.17177](http://arxiv.org/abs/2612.17177)|null|
+|**2026-12-10**|**INSIGHTS: a High-Density, Multi-Metropolitan-Scale Aerial LiDAR Dataset for Transportation Digital Twins**|Jeffrey Liu et.al.|[2612.17098](http://arxiv.org/abs/2612.17098)|null|
+|**2026-12-10**|**PhysDuo: Learning Self and Pairwise Contact Dynamics for Compositional Multi-Object Simulation**|Zhuoman Liu et.al.|[2612.16958](http://arxiv.org/abs/2612.16958)|null|
+|**2026-12-10**|**BriLL: Bridging the Perception Gap in LiDAR Height Maps for Humanoid Locomotion**|Yiwen Wang et.al.|[2612.16671](http://arxiv.org/abs/2612.16671)|null|
+|**2026-12-10**|**Tensor decomposed factor loadings for time-varying covariance estimation and counterfactual imputation**|Luke Hardcastle et.al.|[2612.16609](http://arxiv.org/abs/2612.16609)|null|
+|**2026-12-10**|**Robust 3D Spatial Reasoning under Point-Cloud Degradation: From Diagnosis to Geometry-Anchored Visual Token Restoration**|Chao Hu et.al.|[2612.16572](http://arxiv.org/abs/2612.16572)|null|
+|**2026-12-10**|**SAR-2DGS: Resolution-Decoupled 2D Gaussian Surfel Splatting for Explicit 3D Surface Reconstruction from Multi-View SAR Images**|Hanhong Xu et.al.|[2612.16324](http://arxiv.org/abs/2612.16324)|null|
+|**2026-12-10**|**Sampling correlated nucleons in $^{16}$ O with flow matching generative model**|Jia-Nan Lu et.al.|[2612.16201](http://arxiv.org/abs/2612.16201)|null|
+|**2026-12-10**|**Film2World: Reconstructing Worlds from Edited Films through Semantic and Geometric Reasoning**|Yijiang Liu et.al.|[2612.16144](http://arxiv.org/abs/2612.16144)|null|
+|**2026-12-09**|**Screening and Monitoring AI Agents in a Permissionless Market: Evidence from Two Snapshots of ERC-8004 on 13 Blockchains**|Rischan Mafrur et.al.|[2612.15892](http://arxiv.org/abs/2612.15892)|null|
 |**2026-12-03**|**Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in Degenerate Scenes**|Gaia Borghi et.al.|[2612.06255](http://arxiv.org/abs/2612.06255)|null|
 |**2026-12-03**|**Point Clustering Encoders**|Evangelos Chatzipantazis et.al.|[2612.06017](http://arxiv.org/abs/2612.06017)|null|
 |**2026-12-03**|**Reason the Scene, Reconstruct the Space, Render the Unseen: TinkerCube for Spatial Intelligence**|Zijian Zhang et.al.|[2612.06016](http://arxiv.org/abs/2612.06016)|null|
@@ -10678,6 +10718,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**SoPhy: Physically Plausible Video Generation via Self-Distillation**|Md Haider Zama et.al.|[2612.17344](http://arxiv.org/abs/2612.17344)|null|
+|**2026-12-10**|**Learning Electron Densities for Quantum-Informed Modeling of Biological Systems**|Alejandro J. Garza et.al.|[2612.17340](http://arxiv.org/abs/2612.17340)|null|
+|**2026-12-10**|**A reliable AI-powered Kaplan-Meier estimator**|Rebecca Farina et.al.|[2612.17321](http://arxiv.org/abs/2612.17321)|null|
+|**2026-12-10**|**On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models**|Tommaso Green et.al.|[2612.17319](http://arxiv.org/abs/2612.17319)|null|
+|**2026-12-10**|**Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need**|Axel Huebl et.al.|[2612.17314](http://arxiv.org/abs/2612.17314)|null|
+|**2026-12-10**|**Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning**|Soham Lahiri et.al.|[2612.17312](http://arxiv.org/abs/2612.17312)|null|
+|**2026-12-10**|**Data-driven Ionization-only Background Modeling and Mitigation in XENONnT**|E. Aprile et.al.|[2612.17304](http://arxiv.org/abs/2612.17304)|null|
+|**2026-12-10**|**Random Splits Overstate Knowledge Tracing**|Haiwei Yu et.al.|[2612.17303](http://arxiv.org/abs/2612.17303)|null|
+|**2026-12-10**|**Gaussian Process Regression with Ordinal Mixed Inputs**|Sheng Jiang et.al.|[2612.17297](http://arxiv.org/abs/2612.17297)|null|
+|**2026-12-10**|**Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead**|Jessica Bader et.al.|[2612.17284](http://arxiv.org/abs/2612.17284)|null|
 |**2026-12-03**|**Learning to Learn Experiential Knowledge**|Tong Chen et.al.|[2612.06319](http://arxiv.org/abs/2612.06319)|null|
 |**2026-12-03**|**Sphere Encoders for One-Step Text-to-Image Generation**|Ruchit Rawal et.al.|[2612.06311](http://arxiv.org/abs/2612.06311)|null|
 |**2026-12-03**|**Low-entanglement tensor-network reservoir computing with memory provided by width**|Ryo Sakai et.al.|[2612.06309](http://arxiv.org/abs/2612.06309)|null|
