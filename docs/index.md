@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.15
+## Updated on 2026.12.16
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## SLAM
@@ -9154,6 +9154,15 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-15**|**Image Quality Improvement based on the Variance of Diffusion Restoration Models : an Application to SAR and Medical Ultrasound Imagery**|Yuxin Zhang et.al.|[2612.24563](http://arxiv.org/abs/2612.24563)|null|
+|**2026-12-15**|**InFORM: InSAR Foundation Model for Observation and Risk Monitoring**|Ashutosh Tiwari et.al.|[2612.24040](http://arxiv.org/abs/2612.24040)|null|
+|**2026-12-14**|**The AKT1-MMP9 self-reinforcing pathological loop in neurological Long COVID**|Suvojit Hazra et.al.|[2612.23153](http://arxiv.org/abs/2612.23153)|null|
+|**2026-12-13**|**TerraWorld: A Conditional Generative Foundation Model for Sparse-to-Continuous Earth Observation**|Yingyan Hou et.al.|[2612.20684](http://arxiv.org/abs/2612.20684)|null|
+|**2026-12-13**|**ATRNet-SOS: A new dataset around the world in 1,800 pairs of high-resolution, large-size, near-synchronous, semantic-enriched optical-SAR images**|Xiaodong Chen et.al.|[2612.20400](http://arxiv.org/abs/2612.20400)|null|
+|**2026-12-13**|**Optical Coherence Tomography Guided Hierarchical Global-to-Local Data-driven Tissue Deformation Framework for Robotic Palpation Planning**|Guangshen Ma et.al.|[2612.20335](http://arxiv.org/abs/2612.20335)|null|
+|**2026-12-11**|**EO-DINO: Self-Distillation with No Labels for Earth Observation**|Gajesh Ladhar et.al.|[2612.18500](http://arxiv.org/abs/2612.18500)|null|
+|**2026-12-11**|**MyoFLAME: Inverse-Physics Muscle Activation for Statistical 3D Face Models**|Yixuan Shen et.al.|[2612.18467](http://arxiv.org/abs/2612.18467)|null|
+|**2026-12-11**|**OmniSAR: A Unified Dataset and Benchmark for Few-Shot SAR Image Classification**|Jiyao Qin et.al.|[2612.18029](http://arxiv.org/abs/2612.18029)|null|
 |**2026-12-10**|**A Variational Approach to Elastic Curve Optimization on Deforming Surfaces**|Tom Franke et.al.|[2612.17216](http://arxiv.org/abs/2612.17216)|null|
 |**2026-12-10**|**IsoCal-TTA: Label-Free Online Calibration for Test-Time Adaptation (Student Abstract)**|Vineet Yadav et.al.|[2612.17154](http://arxiv.org/abs/2612.17154)|null|
 |**2026-12-10**|**SAR-2DGS: Resolution-Decoupled 2D Gaussian Surfel Splatting for Explicit 3D Surface Reconstruction from Multi-View SAR Images**|Hanhong Xu et.al.|[2612.16324](http://arxiv.org/abs/2612.16324)|null|
@@ -9552,6 +9561,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-15**|**PokeBot: Physics-Ready Digital Twins from a Phone and a Poke**|Yuze Cai et.al.|[2612.25144](http://arxiv.org/abs/2612.25144)|null|
+|**2026-12-15**|**FROG: A Field Report on Odometer & Gyroscope Odometry for Automotive Applications**|Cedric Le Gentil et.al.|[2612.24759](http://arxiv.org/abs/2612.24759)|null|
+|**2026-12-15**|**LOGIC+: LiDAR-Only Geometric-Intensity Confidence Grids for Drivable Area Estimation**|Juan Luis Hortelano et.al.|[2612.24727](http://arxiv.org/abs/2612.24727)|null|
+|**2026-12-15**|**Dish Metrology for the HIRAX Radio Interferometer**|Jennifer Studer et.al.|[2612.24494](http://arxiv.org/abs/2612.24494)|null|
+|**2026-12-15**|**QR Code Relocalization of Mobile Robots in 2D LiDAR Maps Using Depth-Based SVD Plane Normal Estimation**|M. Karnekar et.al.|[2612.24430](http://arxiv.org/abs/2612.24430)|null|
+|**2026-12-15**|**DRUM: Dense Reliability Utilization Module for Robust Autonomous Driving Perception**|Junhyung Kim et.al.|[2612.24207](http://arxiv.org/abs/2612.24207)|null|
+|**2026-12-15**|**DESPINA: Synthesis of High-Fidelity Planetary Horizon Reconstructions Using DEM-Guided Diffusion**|Adam Nelson-Archer et.al.|[2612.24010](http://arxiv.org/abs/2612.24010)|null|
+|**2026-12-15**|**Open Perception Error Models for Connected and Autonomous Driving**|Luca Lusvarghi et.al.|[2612.23484](http://arxiv.org/abs/2612.23484)|null|
+|**2026-12-14**|**Reins: Agentic Autonomous Driving**|Ellington Kirby et.al.|[2612.22840](http://arxiv.org/abs/2612.22840)|null|
+|**2026-12-14**|**TTRG-Planner: A Robust Multi-Story Global Path Planner**|Liam Boyle et.al.|[2612.22667](http://arxiv.org/abs/2612.22667)|null|
 |**2026-12-10**|**Boosting Driving World Models with LiDAR Supervision**|Stéphane Eilles-Chan Way et.al.|[2612.17126](http://arxiv.org/abs/2612.17126)|null|
 |**2026-12-10**|**INSIGHTS: a High-Density, Multi-Metropolitan-Scale Aerial LiDAR Dataset for Transportation Digital Twins**|Jeffrey Liu et.al.|[2612.17098](http://arxiv.org/abs/2612.17098)|null|
 |**2026-12-10**|**BriLL: Bridging the Perception Gap in LiDAR Height Maps for Humanoid Locomotion**|Yiwen Wang et.al.|[2612.16671](http://arxiv.org/abs/2612.16671)|null|
@@ -9957,6 +9976,11 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-14**|**MuFASA - A Domain-Independent Framework for Rapid Prototyping of Multimodal Sensor Fusion Systems**|Michael Hubner et.al.|[2612.22045](http://arxiv.org/abs/2612.22045)|null|
+|**2026-12-14**|**PyroSTEF: Spatiotemporal Fusion of Multispectral Satellite Observations and Environmental Context for Wildfire Progression Forecasting**|Md Abdullah Al Mazid et.al.|[2612.21543](http://arxiv.org/abs/2612.21543)|null|
+|**2026-12-12**|**Sensitivity of wall-pressure sensors in separated flow over a cone flare at Mach 6**|Curtis Haas et.al.|[2612.20214](http://arxiv.org/abs/2612.20214)|null|
+|**2026-12-11**|**Automatic adjoints from a differentiable general circulation model enable global 4D-Var assimilation**|Sencan Sun et.al.|[2612.18269](http://arxiv.org/abs/2612.18269)|null|
+|**2026-12-10**|**Adaptive Data Fusion with Misaligned Outcomes Using Control Variates**|Nannan Wang et.al.|[2612.17615](http://arxiv.org/abs/2612.17615)|null|
 |**2026-12-10**|**Non-unique interpretations of turbulence measurements using dynamics-guided diffusion**|Andrew Cleary et.al.|[2612.17101](http://arxiv.org/abs/2612.17101)|null|
 |**2026-12-09**|**HealDA v2: Scaling AI data assimilation until it outperforms its own training target**|Aayush Gupta et.al.|[2612.15734](http://arxiv.org/abs/2612.15734)|null|
 |**2026-12-09**|**Towards Global 1km, 1hr Precipitation Data with Diffusion-Based Data**|Shivanshi Singh et.al.|[2612.14729](http://arxiv.org/abs/2612.14729)|null|
@@ -10302,6 +10326,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-15**|**Tour the World Using Internet Photos**|Laith Tahboub et.al.|[2612.25140](http://arxiv.org/abs/2612.25140)|null|
+|**2026-12-15**|**Characterization and Fast Simulation of Geometric Distortions in Low-Field MRI for Machine Learning Applications**|Tonmoy Hossain et.al.|[2612.24881](http://arxiv.org/abs/2612.24881)|null|
+|**2026-12-15**|**FROG: A Field Report on Odometer & Gyroscope Odometry for Automotive Applications**|Cedric Le Gentil et.al.|[2612.24759](http://arxiv.org/abs/2612.24759)|null|
+|**2026-12-15**|**LOGIC+: LiDAR-Only Geometric-Intensity Confidence Grids for Drivable Area Estimation**|Juan Luis Hortelano et.al.|[2612.24727](http://arxiv.org/abs/2612.24727)|null|
+|**2026-12-15**|**Diffeomorphic Neural Maps with Rational Quadratic Spline Couplings**|Lok Ming Lui et.al.|[2612.24616](http://arxiv.org/abs/2612.24616)|null|
+|**2026-12-15**|**SPoTT: Spatio-Temporal Point Cloud Modeling for Transient Thermal Analysis in 3D/3.5D ICs with Physics-Guided Learning**|Yao Lu et.al.|[2612.24533](http://arxiv.org/abs/2612.24533)|null|
+|**2026-12-15**|**PointDPS: Diffusion Posterior Sampling for Point Cloud Inverse Problems**|Changgyoon Oh et.al.|[2612.24048](http://arxiv.org/abs/2612.24048)|null|
+|**2026-12-15**|**CROSS 2: Multi-Session Mapping with Change-Robust Relocalization**|Jiaming Wang et.al.|[2612.23926](http://arxiv.org/abs/2612.23926)|null|
+|**2026-12-15**|**EnvDex: Learning Dexterous Manipulation with Environmental Contacts from One Object Trajectory and Scene Geometry**|Yicheng Ma et.al.|[2612.23722](http://arxiv.org/abs/2612.23722)|null|
+|**2026-12-15**|**Construct3R: Constructivist Perception for Long-Sequence 3D Reconstruction**|Jing Gao et.al.|[2612.23658](http://arxiv.org/abs/2612.23658)|null|
 |**2026-12-10**|**Cauchy-Riemann Regularization for Extrapolation and Structured Representations**|Marina Barannikov et.al.|[2612.17177](http://arxiv.org/abs/2612.17177)|null|
 |**2026-12-10**|**INSIGHTS: a High-Density, Multi-Metropolitan-Scale Aerial LiDAR Dataset for Transportation Digital Twins**|Jeffrey Liu et.al.|[2612.17098](http://arxiv.org/abs/2612.17098)|null|
 |**2026-12-10**|**PhysDuo: Learning Self and Pairwise Contact Dynamics for Compositional Multi-Object Simulation**|Zhuoman Liu et.al.|[2612.16958](http://arxiv.org/abs/2612.16958)|null|
@@ -10718,6 +10752,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-15**|**PokeBot: Physics-Ready Digital Twins from a Phone and a Poke**|Yuze Cai et.al.|[2612.25144](http://arxiv.org/abs/2612.25144)|null|
+|**2026-12-15**|**BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget**|Walter Simoncini et.al.|[2612.25139](http://arxiv.org/abs/2612.25139)|null|
+|**2026-12-15**|**The Case for Machine Cognition**|Adrian de Wynter et.al.|[2612.25135](http://arxiv.org/abs/2612.25135)|null|
+|**2026-12-15**|**Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions**|Benjamin Huth et.al.|[2612.25133](http://arxiv.org/abs/2612.25133)|null|
+|**2026-12-15**|**World Model Planning for Autonomous Mobile Energy Storage in Distribution Network Restoration**|Taoyuan Yu et.al.|[2612.25117](http://arxiv.org/abs/2612.25117)|null|
+|**2026-12-15**|**NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks**|Borun Shi et.al.|[2612.25112](http://arxiv.org/abs/2612.25112)|null|
+|**2026-12-15**|**Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models**|Anastasiia Barkina et.al.|[2612.25092](http://arxiv.org/abs/2612.25092)|null|
+|**2026-12-15**|**Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales**|Ribka Tiruneh et.al.|[2612.25084](http://arxiv.org/abs/2612.25084)|null|
+|**2026-12-15**|**Recency Decayed Prioritization for Context Estimation in Contextual MDPs**|Param Budhraja et.al.|[2612.25083](http://arxiv.org/abs/2612.25083)|null|
+|**2026-12-15**|**Multiscale Scientific Machine Learning Needs Scale-Resolved Evaluation and Design**|Yuxuan Bao et.al.|[2612.25079](http://arxiv.org/abs/2612.25079)|null|
 |**2026-12-10**|**SoPhy: Physically Plausible Video Generation via Self-Distillation**|Md Haider Zama et.al.|[2612.17344](http://arxiv.org/abs/2612.17344)|null|
 |**2026-12-10**|**Learning Electron Densities for Quantum-Informed Modeling of Biological Systems**|Alejandro J. Garza et.al.|[2612.17340](http://arxiv.org/abs/2612.17340)|null|
 |**2026-12-10**|**A reliable AI-powered Kaplan-Meier estimator**|Rebecca Farina et.al.|[2612.17321](http://arxiv.org/abs/2612.17321)|null|
