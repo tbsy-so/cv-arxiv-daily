@@ -1,4 +1,4 @@
-## Updated on 2026.12.21
+## Updated on 2026.12.26
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -1394,7 +1394,7 @@
 |**2021-10-03**|**Quadrotor Control on $SU(2)\times R^3$ with SLAM Integration**|Marcus Greiff et.al.|[2110.01099](http://arxiv.org/abs/2110.01099)|null|
 |**2021-10-02**|**Online Incremental Non-Gaussian Inference for SLAM Using Normalizing Flows**|Qiangqiang Huang et.al.|[2110.00876](http://arxiv.org/abs/2110.00876)|**[link](https://github.com/marineroboticsgroup/nf-isam)**|
 
-<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 ## SFM
 
@@ -2418,7 +2418,7 @@
 |**2021-08-29**|**Solving Viewing Graph Optimization for Simultaneous Position and Rotation Registration**|Seyed-Mahdi Nasiri et.al.|[2108.12876](http://arxiv.org/abs/2108.12876)|null|
 |**2021-08-23**|**Burst Imaging for Light-Constrained Structure-From-Motion**|Ahalya Ravendran et.al.|[2108.09895](http://arxiv.org/abs/2108.09895)|null|
 
-<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 ## Visual Localization
 
@@ -5377,7 +5377,7 @@
 |**2021-09-09**|**CrowdDriven: A New Challenging Dataset for Outdoor Visual Localization**|Ara Jafarzadeh et.al.|[2109.04527](http://arxiv.org/abs/2109.04527)|null|
 |**2021-09-09**|**Keeping an Eye on Things: Deep Learned Features for Long-Term Visual Localization**|Mona Gridseth et.al.|[2109.04041](http://arxiv.org/abs/2109.04041)|**[link](https://github.com/utiasasrl/deep_learned_visual_features)**|
 
-<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 ## Keypoint Detection
 
@@ -5928,7 +5928,7 @@
 |**2021-08-31**|**A Novel Dataset for Keypoint Detection of quadruped Animals from Images**|Prianka Banik et.al.|[2108.13958](http://arxiv.org/abs/2108.13958)|**[link](https://github.com/prinik/awa-pose)**|
 |**2021-08-27**|**A Matching Algorithm based on Image Attribute Transfer and Local Features for Underwater Acoustic and Optical Images**|Xiaoteng Zhou et.al.|[2108.12151](http://arxiv.org/abs/2108.12151)|null|
 
-<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 ## Image Matching
 
@@ -7305,7 +7305,7 @@
 |**2021-08-27**|**Matching Underwater Sonar Images by the Learned Descriptor Based on Style Transfer Method**|Xiaoteng Zhou et.al.|[2108.12072](http://arxiv.org/abs/2108.12072)|null|
 |**2021-08-26**|**Efficient Joint Object Matching via Linear Programming**|Antonio De Rosa et.al.|[2108.11911](http://arxiv.org/abs/2108.11911)|null|
 
-<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 ## NeRF
 
@@ -9176,12 +9176,22 @@
 |**2022-07-29**|**Neural Density-Distance Fields**|Itsuki Ueda et.al.|[2207.14455](http://arxiv.org/abs/2207.14455)|**[link](https://github.com/ueda0319/neddf)**|
 |**2022-07-27**|**Is Attention All NeRF Needs?**|Mukund Varma T et.al.|[2207.13298](http://arxiv.org/abs/2207.13298)|null|
 
-<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 ## InSAR & Time-series Deformation
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-24**|**SAR Pixel Transformation using Custom-Loss U-Net for Glacier Facies Segmentation**|Bikash C. Mahato et.al.|[2612.41081](http://arxiv.org/abs/2612.41081)|null|
+|**2026-12-24**|**Mamba-oil: A Compact State-Space Network with Physical Priors for Oil Spill Segmentation in SAR Imagery**|Artem Vrenev et.al.|[2612.41051](http://arxiv.org/abs/2612.41051)|null|
+|**2026-12-24**|**Repeat-pass interferometry for geosynchronous SAR: InSAR capability assessment of the LuTan-4 mission**|Ke Wang et.al.|[2612.40593](http://arxiv.org/abs/2612.40593)|null|
+|**2026-12-24**|**An Onboard Earth-Observation Processing Chain on a Dual-DPU CubeSat Module**|Trong-An Bui et.al.|[2612.40572](http://arxiv.org/abs/2612.40572)|null|
+|**2026-12-24**|**Nonzero phase shift of evanescent acoustic waves in the lower solar atmosphere**|Hirdesh Kumar et.al.|[2612.40514](http://arxiv.org/abs/2612.40514)|null|
+|**2026-12-24**|**REGISTRAR: Multimodal Remote Sensing Image Registration in the Agentic Era**|Pengyu Dai et.al.|[2612.40364](http://arxiv.org/abs/2612.40364)|null|
+|**2026-12-22**|**Scaling Graph Neural Bandits to Million-Molecule Virtual Screening**|Zakaria Shams Siam et.al.|[2612.37496](http://arxiv.org/abs/2612.37496)|null|
+|**2026-12-22**|**Can We Merge Multiple MLLMs for Comprehensive Earth Observation? A Benchmark of Model Merging in Remote Sensing**|Qingyu Li et.al.|[2612.36568](http://arxiv.org/abs/2612.36568)|null|
+|**2026-12-21**|**Automatic Calibration for mm-Wave MIMO-SAR Imaging via Inverse Simulation**|Mohamed Saleh et.al.|[2612.35312](http://arxiv.org/abs/2612.35312)|null|
+|**2026-12-21**|**Calibrated Confidence-Aware Fusion Network (CCAFN) for COVID-19 CT Image Classification**|Tuba Jameel et.al.|[2612.35165](http://arxiv.org/abs/2612.35165)|null|
 |**2026-12-17**|**A physically motivated layered-interface model for mapping alpine snowpack stratigraphy using SAR tomography**|Luca Mantuanoa et.al.|[2612.28392](http://arxiv.org/abs/2612.28392)|null|
 |**2026-12-17**|**Epistemic Pairwise Maximin Share: Four Agents and Beyond**|Saar Cohen et.al.|[2612.28336](http://arxiv.org/abs/2612.28336)|null|
 |**2026-12-17**|**Reliable Model Selection for Positive-Unlabeled Learning, Under Label Bias and Class Imbalance**|Elias Zavitsanos et.al.|[2612.28197](http://arxiv.org/abs/2612.28197)|null|
@@ -9555,7 +9565,7 @@
 |**2026-01-19**|**VAST: Vascular Flow Analysis and Segmentation for Intracranial 4D Flow MRI**|Abhishek Singh et.al.|[2601.13393](http://arxiv.org/abs/2601.13393)|null|
 |**2025-12-30**|**A multimodal Transformer for InSAR-based ground deformation forecasting with cross-site generalization across Europe**|Wendong Yao et.al.|[2512.23906](http://arxiv.org/abs/2512.23906)|null|
 
-<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 ## Mining Subsidence & Geohazard
 
@@ -9595,12 +9605,22 @@
 |**2020-06-06**|**A precise machine learning aided algorithm for land subsidence or upheave prediction from GNSS time series**|M. Kiani et.al.|[2006.03772](http://arxiv.org/abs/2006.03772)|null|
 |**2020-05-13**|**Deep Learning Framework for Detecting Ground Deformation in the Built Environment using Satellite InSAR data**|Nantheera Anantrasirichai et.al.|[2005.03221](http://arxiv.org/abs/2005.03221)|null|
 
-<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 ## LiDAR & UAV Remote Sensing
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-24**|**Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots**|Jonguk Cheon et.al.|[2612.41439](http://arxiv.org/abs/2612.41439)|null|
+|**2026-12-24**|**Motion from Doppler: Evaluating and Correcting Vehicle Motion in Dynamic Gaussian Splatting of Driving Scenes**|Jianyu Wang et.al.|[2612.40339](http://arxiv.org/abs/2612.40339)|null|
+|**2026-12-24**|**NeuROAM: A Dataset for Large-Scale, Heterogeneous, Multi-Robot SLAM with Real Communication Measurements**|Aniket Gupta et.al.|[2612.40204](http://arxiv.org/abs/2612.40204)|null|
+|**2026-12-23**|**LiZARD: Probabilistic Implicit LiDAR Mapping with Non-Carving Distance Priors**|Matthew McDermott et.al.|[2612.39901](http://arxiv.org/abs/2612.39901)|null|
+|**2026-12-23**|**Seeing Behind the Frames: Amortized Scene Completion from Sparse Posed Views with Depth-Distilled, Geometry-Prior Attention**|Sanjeev Manivannan et.al.|[2612.39658](http://arxiv.org/abs/2612.39658)|null|
+|**2026-12-23**|**Temporal Prediction and Perception-Guided Compression of Roadside LiDAR Features for Cooperative 3D Detection and Tracking**|Zhenwei Yang et.al.|[2612.39400](http://arxiv.org/abs/2612.39400)|null|
+|**2026-12-23**|**Ground Steering of BIOMASS Interferometric Data and its Application to Terrain Topography Retrieval**|Naomi Petrushevsky et.al.|[2612.39339](http://arxiv.org/abs/2612.39339)|null|
+|**2026-12-23**|**Align to Cooperate: AI-RAN Coordination for Multi-Robot Spatial Alignment**|Seung-Woo Ko et.al.|[2612.39240](http://arxiv.org/abs/2612.39240)|null|
+|**2026-12-23**|**MARO: Bounding Heading Drift in Single-Chip Radar Odometry with Indoor Walls**|Tingwei Chen et.al.|[2612.39231](http://arxiv.org/abs/2612.39231)|null|
+|**2026-12-23**|**ZeroSync: Learning Motion Matching from Paired Relative Timestamp Shifts**|Yangfan Xu et.al.|[2612.39182](http://arxiv.org/abs/2612.39182)|null|
 |**2026-12-18**|**HeLi-Loc: Heterogeneous LiDAR Global Localization for Autonomous Driving Systems**|Ziyue Wang et.al.|[2612.29948](http://arxiv.org/abs/2612.29948)|null|
 |**2026-12-17**|**Conscious Frontier Analysis Model: Learning-Based Path Planning for PointGoal Navigation**|Shri Harish Manoharan et.al.|[2612.29779](http://arxiv.org/abs/2612.29779)|null|
 |**2026-12-17**|**CloudWeaver: Generative 3D Cloud Reconstruction from a Single Satellite Image**|Paul Borne Pons et.al.|[2612.29328](http://arxiv.org/abs/2612.29328)|null|
@@ -10022,12 +10042,21 @@
 |**2026-04-03**|**An Open-Source LiDAR and Monocular Off-Road Autonomous Navigation Stack**|Rémi Marsal et.al.|[2604.03096](http://arxiv.org/abs/2604.03096)|null|
 |**2026-04-03**|**RayMamba: Ray-Aligned Serialization for Long-Range 3D Object Detection**|Cheng Lu et.al.|[2604.02903](http://arxiv.org/abs/2604.02903)|null|
 
-<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 ## Multi-source Data Fusion
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-24**|**REGISTRAR: Multimodal Remote Sensing Image Registration in the Agentic Era**|Pengyu Dai et.al.|[2612.40364](http://arxiv.org/abs/2612.40364)|null|
+|**2026-12-23**|**Calibration data in spatial data fusion with correlated source biases: checking, choosing the target, and combining**|Shinichiro Shirota et.al.|[2612.39035](http://arxiv.org/abs/2612.39035)|null|
+|**2026-12-23**|**Likelihood guidance across forecast distributions in Lorenz-63 diffusion data assimilation**|Weiqi Tao et.al.|[2612.38517](http://arxiv.org/abs/2612.38517)|null|
+|**2026-12-23**|**Diffusion-based Generative Modeling for Accelerating Atmospheric Data Assimilation**|Melissa Adrian et.al.|[2612.38227](http://arxiv.org/abs/2612.38227)|null|
+|**2026-12-22**|**Sequential Data Assimilation using Rolling Diffusion Models with Editable History**|Weibin Chen et.al.|[2612.37501](http://arxiv.org/abs/2612.37501)|null|
+|**2026-12-21**|**Fusion.BiTab: Scalable Integration of Bi-dimensional Tables**|Gyanendra Shrestha et.al.|[2612.35320](http://arxiv.org/abs/2612.35320)|null|
+|**2026-12-21**|**Design-Space Analysis of Plug-and-Play Diffusion for PDE-Constrained Inverse Problems**|Seungjun Lee et.al.|[2612.33764](http://arxiv.org/abs/2612.33764)|null|
+|**2026-12-20**|**Deformable Fabric State Estimation for Composite Forming via Physics-Informed Data Assimilation**|Joel Janek Dabrowski et.al.|[2612.33648](http://arxiv.org/abs/2612.33648)|null|
+|**2026-12-18**|**Bayesian Physics-Informed Neural Networks in Fire Front Prediction**|Joel Janek Dabrowski et.al.|[2612.30068](http://arxiv.org/abs/2612.30068)|null|
 |**2026-12-17**|**Data assimilation and model validation for collective behavior**|Jasper Weinburd et.al.|[2612.29662](http://arxiv.org/abs/2612.29662)|null|
 |**2026-12-17**|**Agentic Data Integration: Towards Understanding Agent-generated Code**|Ralph Peeters et.al.|[2612.28639](http://arxiv.org/abs/2612.28639)|null|
 |**2026-12-17**|**Recovering causal information flow in partially observed dynamical systems**|Yuan Yang et.al.|[2612.28613](http://arxiv.org/abs/2612.28613)|null|
@@ -10349,7 +10378,7 @@
 |**2026-03-27**|**The Ice Sheet State and Parameter Estimator (ICESEE) Library (v1.0.0): Ensemble Kalman Filtering for Ice Sheet Models**|Brian Kyanjo et.al.|[2603.26947](http://arxiv.org/abs/2603.26947)|null|
 |**2026-03-26**|**Transdimensional Data Assimilation for dynamic model selection problems**|Márk Somogyvári et.al.|[2603.25318](http://arxiv.org/abs/2603.25318)|null|
 
-<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 ## Point Cloud & 3D Processing
 
@@ -10366,7 +10395,7 @@
 |**2026-03-06**|**KISS-IMU: Self-supervised Inertial Odometry with Motion-balanced Learning and Uncertainty-aware Inference**|Jiwon Choi et.al.|[2603.06205](http://arxiv.org/abs/2603.06205)|null|
 |**2026-03-06**|**Transforming Omnidirectional RGB-LiDAR data into 3D Gaussian Splatting**|Semin Bae et.al.|[2603.06061](http://arxiv.org/abs/2603.06061)|null|
 
-<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 ## AI & PINNs in Remote Sensing
 
@@ -10383,12 +10412,22 @@
 |**2026-04-07**|**Probing the Factorized Island Branch with the Capacity of Entanglement in JT Gravity**|Raúl Arias et.al.|[2604.05815](http://arxiv.org/abs/2604.05815)|null|
 |**2026-04-07**|**Physics-Informed Neural Optimal Control for Precision Immobilization Technique in Emergency Scenarios**|Yangye Jiang et.al.|[2604.05758](http://arxiv.org/abs/2604.05758)|null|
 
-<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 ## Point Cloud Processing
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-24**|**Allo3DLM: Video-Free Motion Captioning in the Context of Environment**|Dominik Hollidt et.al.|[2612.41351](http://arxiv.org/abs/2612.41351)|null|
+|**2026-12-24**|**cinnamon: A Python Library for Declaring, Checking, and Reusing Configuration Spaces in Machine Learning**|Federico Ruggeri et.al.|[2612.41309](http://arxiv.org/abs/2612.41309)|null|
+|**2026-12-24**|**PointCRO: Class-Competition Relative Optimization for Point Cloud Segmentation**|Xinxing Yu et.al.|[2612.41213](http://arxiv.org/abs/2612.41213)|null|
+|**2026-12-24**|**One-shot contact-rich manipulation via keypoint-anchored retargeting**|Xinjian Deng et.al.|[2612.41192](http://arxiv.org/abs/2612.41192)|null|
+|**2026-12-24**|**H&E Meets IHC: A Registered Breast Cancer Dataset and Correspondence-Guided Multi-Stain Learning**|Mehran Hosseinzadeh et.al.|[2612.41145](http://arxiv.org/abs/2612.41145)|null|
+|**2026-12-24**|**COLD: Correcting Open-Loop Dexterous Trajectories from Reinforcement Learning with LLMs and Human Feedback**|Xing Liu et.al.|[2612.41132](http://arxiv.org/abs/2612.41132)|null|
+|**2026-12-24**|**Sweat and Subjectivity Copyright Impulses**|Danny Friedmann et.al.|[2612.40607](http://arxiv.org/abs/2612.40607)|null|
+|**2026-12-24**|**HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction**|Shaocong Dong et.al.|[2612.40471](http://arxiv.org/abs/2612.40471)|null|
+|**2026-12-24**|**Geometry-Consistent Multimodal Abdominal Image Registration with Structural-Prior-Guided Pre-alignment**|Quanhai Bai et.al.|[2612.40438](http://arxiv.org/abs/2612.40438)|null|
+|**2026-12-24**|**PNEO: Pairwise Neural Energy Operators for Scalable Collision Dynamics of 3D Deformable Objects**|Yixiong Jing et.al.|[2612.40383](http://arxiv.org/abs/2612.40383)|null|
 |**2026-12-18**|**ViRaD: Learning 4D Radar Semantics from Vision Foundation Model with Geometric Consistency**|Samuel Harding et.al.|[2612.29900](http://arxiv.org/abs/2612.29900)|null|
 |**2026-12-18**|**SampleVGGT: Breaking the Eviction Bias for Accurate and Efficient Long-Horizon Visual Geometry Streaming**|Tho Mai et.al.|[2612.29870](http://arxiv.org/abs/2612.29870)|null|
 |**2026-12-17**|**Registration-Based Detection of Craniectomy Defects and Patient-Specific Cranioplasty Implant Design from Pre- and Post-operative CT**|Mouhammed Soliman et.al.|[2612.29728](http://arxiv.org/abs/2612.29728)|null|
@@ -10821,12 +10860,22 @@
 |**2026-04-06**|**PointTPA: Dynamic Network Parameter Adaptation for 3D Scene Understanding**|Siyuan Liu et.al.|[2604.04933](http://arxiv.org/abs/2604.04933)|null|
 |**2026-04-06**|**ANX: Protocol-First Design for AI Agent Interaction with a Supporting 3EX Decoupled Architecture**|Xu Mingze et.al.|[2604.04820](http://arxiv.org/abs/2604.04820)|null|
 
-<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 ## AI in Remote Sensing
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-24**|**Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning**|Abdelrahman Elsayed et.al.|[2612.41432](http://arxiv.org/abs/2612.41432)|null|
+|**2026-12-24**|**MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution**|Shabnam Hassani et.al.|[2612.41428](http://arxiv.org/abs/2612.41428)|null|
+|**2026-12-24**|**Learning to Trade Efficiently with Financial World Models**|Humzah Merchant et.al.|[2612.41421](http://arxiv.org/abs/2612.41421)|null|
+|**2026-12-24**|**Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent**|Filippo de Feo et.al.|[2612.41420](http://arxiv.org/abs/2612.41420)|null|
+|**2026-12-24**|**Distance based feature selection for microRNA-cancer classification**|Aljosa Marjanovic et.al.|[2612.41404](http://arxiv.org/abs/2612.41404)|null|
+|**2026-12-24**|**Improved Analysis of Stein Variational Gradient Descent**|Zijian Liu et.al.|[2612.41400](http://arxiv.org/abs/2612.41400)|null|
+|**2026-12-24**|**Linear-Time Projection onto the $\ell_{1,\infty}$ Norm Ball**|Laurent Condat et.al.|[2612.41356](http://arxiv.org/abs/2612.41356)|null|
+|**2026-12-24**|**The Operational Value of Learned Traffic Information in Electric Vehicle Routing and Recharging**|Golman Rahmanifar et.al.|[2612.41342](http://arxiv.org/abs/2612.41342)|null|
+|**2026-12-24**|**CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps**|Mingzhi Zhang et.al.|[2612.41338](http://arxiv.org/abs/2612.41338)|null|
+|**2026-12-24**|**NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale**|Xinyuan Xie et.al.|[2612.41334](http://arxiv.org/abs/2612.41334)|null|
 |**2026-12-18**|**ChronoSync: Recovering Long-Horizon Coupled Dynamics via Cross-Field Synchronization of Decoupled Diffusion Models**|Somayajulu L. N. Dhulipala et.al.|[2612.30031](http://arxiv.org/abs/2612.30031)|null|
 |**2026-12-18**|**Discriminating photophobic axion-like particles through electron kinematics at FCC-ee**|Yu-Peng Jiao et.al.|[2612.30029](http://arxiv.org/abs/2612.30029)|null|
 |**2026-12-18**|**Can JPEG Suppress Prompt Backdoors in Medical Vision-Language Classifiers?**|Johnpaul Ogah et.al.|[2612.30024](http://arxiv.org/abs/2612.30024)|null|
@@ -11268,7 +11317,7 @@
 |**2026-04-07**|**Gym-Anything: Turn any Software into an Agent Environment**|Pranjal Aggarwal et.al.|[2604.06126](http://arxiv.org/abs/2604.06126)|null|
 |**2026-04-07**|**A Large-Scale Empirical Comparison of Meta-Learners and Causal Forests for Heterogeneous Treatment Effect Estimation in Marketing Uplift Modeling**|Aman Singh et.al.|[2604.06123](http://arxiv.org/abs/2604.06123)|null|
 
-<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
