@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.31
+## Updated on 2027.01.01
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## SLAM
@@ -9154,6 +9154,9 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**Long-Tailed Land-Cover Segmentation in Single-Polarization SAR Imagery**|Ali Caglayan et.al.|[2612.50882](http://arxiv.org/abs/2612.50882)|null|
+|**2026-12-31**|**A 5-MS/s 100-kHz-BW Noise-Shaping SAR ADC With a Bridged-Load Weighted Comparator in 130-nm CMOS**|Haoyue Yan et.al.|[2612.49867](http://arxiv.org/abs/2612.49867)|null|
+|**2026-12-30**|**Microwave Inactivation of Respiratory Viruses: An Overall Assessment**|Gaspare Galati et.al.|[2612.49423](http://arxiv.org/abs/2612.49423)|null|
 |**2026-12-30**|**Selective Answer Replacement in Frozen Language Models**|Jubba Smail et.al.|[2612.48651](http://arxiv.org/abs/2612.48651)|null|
 |**2026-12-30**|**An Improved Nutcracker Optimization Algorithm with Competitive and Cooperative Strategies for Constrained Optimization Problems**|Jiahao Liu et.al.|[2612.47599](http://arxiv.org/abs/2612.47599)|null|
 |**2026-12-30**|**Graph-Based Pair Selection for SBAS InSAR Time Series**|Bertrand Rouet-Leduc et.al.|[2612.47573](http://arxiv.org/abs/2612.47573)|null|
@@ -9590,6 +9593,14 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**PHAME: Polar Hierarchical Adaptive Multi-task Encoder for Joint 3D Detection and Occupancy Prediction**|Yong Du et.al.|[2612.50817](http://arxiv.org/abs/2612.50817)|null|
+|**2026-12-31**|**Turning Aerial LiDAR Surveys into Digital Twins for Model Training with Racine-Lidar-F**| Racine AI Team et.al.|[2612.50694](http://arxiv.org/abs/2612.50694)|null|
+|**2026-12-31**|**OROS-3D: Adapting a Forest Foundation Model to Sparse Airborne LiDAR on Steep Terrain**|Sansar Raj Meena et.al.|[2612.50326](http://arxiv.org/abs/2612.50326)|null|
+|**2026-12-31**|**Heterogeneous Multi-Robot Air-Ground Collaborative SLAM**|Haichuan Li et.al.|[2612.50084](http://arxiv.org/abs/2612.50084)|null|
+|**2026-12-31**|**DirectDraw: Evaluating Proposal-Free 3D Car Annotation with Vision-Language Models for Detector Training**|Yumin Han et.al.|[2612.50067](http://arxiv.org/abs/2612.50067)|null|
+|**2026-12-31**|**Robust Utility Networks Registration with Powerline Segmentation on Noisy Point Clouds**|Anuja Saini et.al.|[2612.50060](http://arxiv.org/abs/2612.50060)|null|
+|**2026-12-31**|**QR-DOV: A DeepONet-Aided Unscented Kalman Filter for Quadrupedal Robot Navigation**|Gal Versano et.al.|[2612.50035](http://arxiv.org/abs/2612.50035)|null|
+|**2026-12-30**|**Towards Generalizable and Explainable End-to-End Sensor Self-Calibration for Safer Vehicle Perception**|Arya Rachman et.al.|[2612.49116](http://arxiv.org/abs/2612.49116)|null|
 |**2026-12-30**|**Bounding Observation Reuse in Feedback-Free Air-to-Ground Cooperative Perception**|Yangxiao Zhu et.al.|[2612.48843](http://arxiv.org/abs/2612.48843)|null|
 |**2026-12-30**|**Lightning-GS: Geometry-Guided LiDAR-Camera 3D Gaussian Splatting for Novel View Synthesis**|Yang Liu et.al.|[2612.48734](http://arxiv.org/abs/2612.48734)|null|
 |**2026-12-30**|**Roadside-Aided Drift Correction for Streaming Visual Reconstruction**|Feng Huang et.al.|[2612.48154](http://arxiv.org/abs/2612.48154)|null|
@@ -10406,6 +10417,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**Mamba4RIO: Learned 4D Radar-Inertial Odometry with Selective State Space Models**|Luca Oriolo et.al.|[2612.50892](http://arxiv.org/abs/2612.50892)|null|
+|**2026-12-31**|**Old Ideas, New Authors: Agent-Tuned Grasp Programs Rival Learned Models**|Srinivas Kantha Reddy et.al.|[2612.50692](http://arxiv.org/abs/2612.50692)|null|
+|**2026-12-31**|**PoseAdapt: Pose-Conditioned Action Policy Learning with Test-Time Adaptation for Robotic Manipulation**|Jian Liu et.al.|[2612.50682](http://arxiv.org/abs/2612.50682)|null|
+|**2026-12-31**|**EdgeVPS: A Satellite-Image-Aided Edge Visual Positioning System for GNSS-Denied Flight**|Chunyu Li et.al.|[2612.50437](http://arxiv.org/abs/2612.50437)|null|
+|**2026-12-31**|**CounterGround3D: Probing and Improving 3D LMM Grounding with a Counterfactual Intervention Benchmark**|Quan Liu et.al.|[2612.50188](http://arxiv.org/abs/2612.50188)|null|
+|**2026-12-31**|**Radar2Cam: 4D-Radar-to-Camera Image Generation with Detector Consistency and Camera-Plane Radar Tokens**|Yumin Han et.al.|[2612.50074](http://arxiv.org/abs/2612.50074)|null|
+|**2026-12-31**|**Robust Utility Networks Registration with Powerline Segmentation on Noisy Point Clouds**|Anuja Saini et.al.|[2612.50060](http://arxiv.org/abs/2612.50060)|null|
+|**2026-12-31**|**ConsCa: Context-Aware Scale Estimation for Long-Horizon Monocular 3D Reconstruction**|Xiaohan Lu et.al.|[2612.49943](http://arxiv.org/abs/2612.49943)|null|
+|**2026-12-31**|**DexGenTransfer: Cross-Embodiment Dexterous Grasp Generation with Training-Free Interaction Adaptation**|Junhao Wang et.al.|[2612.49752](http://arxiv.org/abs/2612.49752)|null|
+|**2026-12-30**|**Geometry of correlations**|Wojciech Chachólski et.al.|[2612.49446](http://arxiv.org/abs/2612.49446)|null|
 |**2026-12-30**|**FidOpt: A frictionless research exchange for biomedical imaging**|Valentin Boussot et.al.|[2612.48856](http://arxiv.org/abs/2612.48856)|null|
 |**2026-12-30**|**Lightning-GS: Geometry-Guided LiDAR-Camera 3D Gaussian Splatting for Novel View Synthesis**|Yang Liu et.al.|[2612.48734](http://arxiv.org/abs/2612.48734)|null|
 |**2026-12-30**|**The Weather Alibi: Cross-Carrier Causal Auditing of Airline "Weather" and Unmatched "ATC/NAS" Attribution in U.S. Federal Aviation Filings**|Joseph Call et.al.|[2612.48713](http://arxiv.org/abs/2612.48713)|null|
@@ -10862,6 +10883,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**Non-Identifiability of Volatility and Stochasticity: Implications for Exploration and Its Interpretation**|Yueyang Liu et.al.|[2612.50958](http://arxiv.org/abs/2612.50958)|null|
+|**2026-12-31**|**Few-Shot Causal Effect Estimation for New Continuous Treatments via Foundation Model Embeddings**|Sophie M. Woodward et.al.|[2612.50951](http://arxiv.org/abs/2612.50951)|null|
+|**2026-12-31**|**The Sample Complexity of Private PAC Learning**|Prathamesh Dharangutte et.al.|[2612.50950](http://arxiv.org/abs/2612.50950)|null|
+|**2026-12-31**|**LoFaR: Understanding RoPE and Extending Models Far Beyond Their Training Length Efficiently**|Yintao Tai et.al.|[2612.50938](http://arxiv.org/abs/2612.50938)|null|
+|**2026-12-31**|**Reversed Action Effects in Driving World Models**|Jewel Benny et.al.|[2612.50937](http://arxiv.org/abs/2612.50937)|null|
+|**2026-12-31**|**Regular-to-Singular Transfer of Statistical Models: Which Statistics Should a Frozen Network Receive?**|Yuyang Zhang et.al.|[2612.50934](http://arxiv.org/abs/2612.50934)|null|
+|**2026-12-31**|**Impact of Attack-Contaminated Traffic History on Unsupervised IoT Intrusion Detection**|Thi Thu Hang Nguyen et.al.|[2612.50930](http://arxiv.org/abs/2612.50930)|null|
+|**2026-12-31**|**A universal model for quasiparticle electronic structure**|Si-Yu Wang et.al.|[2612.50927](http://arxiv.org/abs/2612.50927)|null|
+|**2026-12-31**|**Forecasting Short-Budget Reasoning Accuracy: Grid Artifacts, Extrapolation Limits, and Readout Sensitivity**|Haitian Zhong et.al.|[2612.50924](http://arxiv.org/abs/2612.50924)|null|
+|**2026-12-31**|**Conic Programming for Transformer Certification**|Masoud Ataei et.al.|[2612.50919](http://arxiv.org/abs/2612.50919)|null|
 |**2026-12-30**|**EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses**|Yan Zhan et.al.|[2612.48915](http://arxiv.org/abs/2612.48915)|null|
 |**2026-12-30**|**PAMPA: Photos And Multilingual Polygon Annotations**|Noé Y. Flandre et.al.|[2612.48898](http://arxiv.org/abs/2612.48898)|null|
 |**2026-12-30**|**Optimistic Multiplicative Weights in Zero-Sum Games: Linear Convergence and Sharp Optimism Thresholds**|Michael Sullins et.al.|[2612.48891](http://arxiv.org/abs/2612.48891)|null|
